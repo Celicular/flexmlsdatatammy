@@ -1,10 +1,25 @@
 from fastapi import FastAPI, Query, BackgroundTasks
 from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
 import json
 from typing import Optional, List
 from main import PropertyManager
 
 app = FastAPI(title="Property API", version="1.0.0")
+
+# ✅ CORS FIX
+origins = [
+    "*",  # allow all (quick fix)
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 def check_and_resync_background():
     """Background task to check and resync if needed."""

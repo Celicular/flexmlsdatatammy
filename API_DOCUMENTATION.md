@@ -30,9 +30,9 @@ python main.py
 python -m uvicorn api:app --host 0.0.0.0 --port 8000
 ```
 
-The API will be available at `http://localhost:8000`
+The API will be available at `https://flexmlsdatatammy.onrender.com:8000`
 
-Interactive API documentation (Swagger UI) is available at `http://localhost:8000/docs`
+Interactive API documentation (Swagger UI) is available at `https://flexmlsdatatammy.onrender.com:8000/docs`
 
 ## API Endpoints
 
@@ -45,7 +45,7 @@ Returns API information and available endpoints.
 #### Request
 
 ```bash
-curl http://localhost:8000/
+curl https://flexmlsdatatammy.onrender.com:8000/
 ```
 
 #### Response
@@ -93,19 +93,19 @@ Returns properties with pagination support and optional filtering.
 **Get first 5 properties:**
 
 ```bash
-curl "http://localhost:8000/paginated?page=1&limit=5"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?page=1&limit=5"
 ```
 
 **Get properties between $400k-$800k with 2 bedrooms:**
 
 ```bash
-curl "http://localhost:8000/paginated?page=1&limit=10&pricemin=400000&pricemax=800000&beds=2"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?page=1&limit=10&pricemin=400000&pricemax=800000&beds=2"
 ```
 
 **Get page 3 with land properties only:**
 
 ```bash
-curl "http://localhost:8000/paginated?page=3&limit=10&landpropertyonly=true"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?page=3&limit=10&landpropertyonly=true"
 ```
 
 #### Response
@@ -168,19 +168,19 @@ Same as `/paginated` (except `page` and `limit` are not applicable)
 **Get all land properties:**
 
 ```bash
-curl "http://localhost:8000/filtered?landpropertyonly=true"
+curl "https://flexmlsdatatammy.onrender.com:8000/filtered?landpropertyonly=true"
 ```
 
 **Get properties between $500k-$1M:**
 
 ```bash
-curl "http://localhost:8000/filtered?pricemin=500000&pricemax=1000000"
+curl "https://flexmlsdatatammy.onrender.com:8000/filtered?pricemin=500000&pricemax=1000000"
 ```
 
 **Get properties with 3 bathrooms:**
 
 ```bash
-curl "http://localhost:8000/filtered?bathrooms=3"
+curl "https://flexmlsdatatammy.onrender.com:8000/filtered?bathrooms=3"
 ```
 
 #### Response
@@ -218,13 +218,13 @@ Same as `/filtered`
 **Get all properties with metadata:**
 
 ```bash
-curl "http://localhost:8000/all"
+curl "https://flexmlsdatatammy.onrender.com:8000/all"
 ```
 
 **Get all properties with 2+ bedrooms:**
 
 ```bash
-curl "http://localhost:8000/all?beds=2"
+curl "https://flexmlsdatatammy.onrender.com:8000/all?beds=2"
 ```
 
 #### Response
@@ -272,10 +272,10 @@ You can combine multiple filters in a single request:
 
 ```bash
 # High-end properties with multiple bedrooms
-curl "http://localhost:8000/paginated?pricemin=1000000&beds=3&bathrooms=2"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?pricemin=1000000&beds=3&bathrooms=2"
 
 # Affordable land properties
-curl "http://localhost:8000/paginated?pricemax=500000&landpropertyonly=true"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?pricemax=500000&landpropertyonly=true"
 ```
 
 ### Filter Behavior
@@ -319,7 +319,7 @@ The `last_synced` timestamp is available in:
 
 Example:
 ```bash
-curl http://localhost:8000/all | grep last_synced
+curl https://flexmlsdatatammy.onrender.com:8000/all | grep last_synced
 ```
 
 ---
@@ -439,7 +439,7 @@ python -m uvicorn api:app --host 0.0.0.0 --port 9000
 Request a specific limit in the query parameter:
 
 ```bash
-curl "http://localhost:8000/paginated?page=1&limit=20"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?page=1&limit=20"
 ```
 
 ---
@@ -448,8 +448,8 @@ curl "http://localhost:8000/paginated?page=1&limit=20"
 
 FastAPI provides automatic, interactive API documentation:
 
-- **Swagger UI**: `http://localhost:8000/docs`
-- **ReDoc**: `http://localhost:8000/redoc`
+- **Swagger UI**: `https://flexmlsdatatammy.onrender.com:8000/docs`
+- **ReDoc**: `https://flexmlsdatatammy.onrender.com:8000/redoc`
 
 These interfaces allow you to:
 - Test endpoints directly
@@ -464,19 +464,19 @@ These interfaces allow you to:
 
 ```bash
 # Get root info
-curl http://localhost:8000/
+curl https://flexmlsdatatammy.onrender.com:8000/
 
 # Get first 10 properties
-curl http://localhost:8000/paginated
+curl https://flexmlsdatatammy.onrender.com:8000/paginated
 
 # Get properties in price range
-curl "http://localhost:8000/paginated?pricemin=300000&pricemax=600000"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?pricemin=300000&pricemax=600000"
 
 # Get land properties only
-curl "http://localhost:8000/filtered?landpropertyonly=true"
+curl "https://flexmlsdatatammy.onrender.com:8000/filtered?landpropertyonly=true"
 
 # Get specific page
-curl "http://localhost:8000/paginated?page=5&limit=20"
+curl "https://flexmlsdatatammy.onrender.com:8000/paginated?page=5&limit=20"
 ```
 
 ### Python Examples
@@ -484,7 +484,7 @@ curl "http://localhost:8000/paginated?page=5&limit=20"
 ```python
 import requests
 
-BASE_URL = "http://localhost:8000"
+BASE_URL = "https://flexmlsdatatammy.onrender.com:8000"
 
 # Get root info
 response = requests.get(f"{BASE_URL}/")
@@ -549,3 +549,9 @@ python -c "import json; import sys; data = json.load(sys.stdin); print(len(data)
 ## License & Usage
 
 This API is built for internal property management purposes. All property data is sourced from authorized MLS feeds.
+
+
+
+json example
+
+{"card_id":"20250410021225645787000000","status":"Active","latitude":"18.319022","longitude":"-64.766644","card_price":"695000.0","href":"https://my.flexmls.com/tameladonnelly/search/idx_links/20211211180913981114000000/listings/20250410021225645787000000?from_filter=false","ListingKey":"20250410021225645787000000","ListAgentId":"20020115145243688202000000","MlsId":"20011203192944200995000000","BedsTotal":null,"BathsTotal":null,"StreetNumber":"15A-9-7","StreetDirPrefix":null,"StreetName":"Rendezvous & Ditleff","StreetSuffix":null,"StreetDirSuffix":null,"StreetAdditionalInfo":null,"City":"St John","StateOrProvince":"VI","PostalCode":"00830","ListingId":"25-109","CurrentPrice":695000.0,"ListPrice":695000.0,"MlsStatus":"Active","Latitude":18.319022,"Longitude":-64.766644,"StandardFields":{"Latitude":18.319022,"Longitude":-64.766644,"PropertyClass":null,"PropertyType":"Land","ListPriceLow":null,"ListPriceHigh":null,"StandardStatus":"Active","CurrentPrice":695000.0},"address_line1":"15A-9-7 Rendezvous & Ditleff","address_line2":"St John, VI 00830","mls_number":"#25-109","ui_price":"$695,000","card_fields":{"estate":"Rendezvous & Ditleff","parcel_number":"15A-9-7","total_bedrooms":"","total_bathrooms":"","lot_size_(+/-)_legacy":"","sold_price":""},"images":["https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021641969388000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250419024329840193000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642018588000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642115726000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642165265000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642213219000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642263633000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642313615000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642363284000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642409372000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642455747000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642501834000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410232036292810000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021642068713000000-o.jpg","https://cdn.resize.sparkplatform.com/stj/640x480/true/20250410021641902843000000-o.jpg"],"Name":"15A-9-7 Rendezvous & Ditleff"},
