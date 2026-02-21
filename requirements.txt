@@ -1,0 +1,5 @@
+fastapi==0.88.0
+uvicorn==0.34.3
+requests==2.32.5
+tqdm==4.67.1
+pydantic==1.10.26
